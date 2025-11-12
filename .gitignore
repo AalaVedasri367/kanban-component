@@ -1,0 +1,10 @@
+node_modules
+dist
+.storybook-out
+storybook-static
+.env
+.vscode
+.DS_Store
+npm-debug.log
+package-lock.json
+yarn.lock
